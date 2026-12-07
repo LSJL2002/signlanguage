@@ -48,7 +48,7 @@ class _MyAppState extends State<MyApp> {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       navigatorObservers: [trackingRouteObserver],
-      title: 'Lanying',
+      title: 'SignFlow',
       theme: ThemeData(
         useMaterial3: true,
         scaffoldBackgroundColor: AppPalette.paper,

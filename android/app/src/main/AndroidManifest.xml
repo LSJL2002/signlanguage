@@ -8,7 +8,7 @@
 
     <application
         android:allowBackup="false"
-        android:label="signlanguage"
+        android:label="SignFlow"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

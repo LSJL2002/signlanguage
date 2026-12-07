@@ -25,6 +25,9 @@ android {
     buildTypes {
         release {
             signingConfig = signingConfigs.getByName("debug")
+            // R8 strips classes ONNX Runtime / MediaPipe load via JNI/reflection -> crash at runtime.
+            isMinifyEnabled = false
+            isShrinkResources = false
         }
     }
 
